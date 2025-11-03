@@ -10,6 +10,7 @@ import { AuthModule } from './auth/auth.module'
 import { CoreModule } from './core/core.module'
 import { FeedbackModule } from './feedback/feedback.module'
 import { HealthModule } from './health/health.module'
+import { ChatModule } from './chat/chat.module';
 
 const imports = [
   MulterModule.register({
@@ -21,7 +22,8 @@ const imports = [
   CoreModule,
   FeedbackModule,
   AnswerModule,
-  HealthModule
+  HealthModule,
+  ChatModule
 ]
 
 // Solo importa RedisModule si no estamos en desarrollo
